@@ -1,0 +1,22 @@
+{
+  "sample_invoice.png": {
+    "vendor": "Generic Test Vendor",
+    "date": "2025-01-12",
+    "invoiceNumber": "INV-9999",
+    "total": 125.0,
+    "items": [
+      {
+        "description": "Widget A",
+        "quantity": 2,
+        "unitPrice": 50.0,
+        "total": 100.0
+      },
+      {
+        "description": "Service Fee",
+        "quantity": 1,
+        "unitPrice": 25.0,
+        "total": 25.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+INFO:     Started server process [2150]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+Starting Optimized Vision OCR Backend on http://localhost:8000
+INFO:     127.0.0.1:61452 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61452 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+Processing file: 0bb817f9fe1e7f0a24f562c1f4bb079a.pdf (application/pdf)
+Preparing high-res images for Vision AI...
+Vision Processing: 1 pages
+Visual preparation completed in 142ms
+Connecting to Vision AI Model...
+Auto-classifying document...
+Document classified as: thinkgotitletsseethedocumenthasinvoicepackinglist
+Unknown classification 'thinkgotitletsseethedocumenthasinvoicepackinglist', falling back to invoice
+AI response received in 112689ms
+INFO:     127.0.0.1:61474 - "POST /process HTTP/1.1" 200 OK
+Processing file: 0bb817f9fe1e7f0a24f562c1f4bb079a.pdf (application/pdf)
+Preparing high-res images for Vision AI...
+Vision Processing: 1 pages
+Visual preparation completed in 130ms
+Connecting to Vision AI Model...
+Auto-classifying document...
+Document classified as: invoice
+AI response received in 46357ms
+INFO:     127.0.0.1:61514 - "POST /process HTTP/1.1" 200 OK
+Processing file: test_invoice.png (image/png)
+Preparing high-res images for Vision AI...
+Visual preparation completed in 64ms
+Connecting to Vision AI Model...
+AI response received in 45046ms
+INFO:     127.0.0.1:61627 - "POST /process HTTP/1.1" 200 OK
