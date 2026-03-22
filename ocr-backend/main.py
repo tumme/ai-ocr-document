@@ -85,6 +85,15 @@ def extract_content_with_vision(file_bytes: bytes, is_pdf: bool) -> list[dict[st
             img = img.resize(new_size, Image.Resampling.LANCZOS)
             print(f"Resized image to {new_size}")
 
+        # Convert RGBA to RGB if necessary (JPEG doesn't support transparency)
+        if img.mode == 'RGBA':
+            # Create a white background for transparency
+            background = Image.new('RGB', img.size, (255, 255, 255))
+            background.paste(img, mask=img.split()[-1])  # Use alpha channel as mask
+            img = background
+        elif img.mode != 'RGB':
+            img = img.convert('RGB')
+
         # Convert back to bytes as JPEG for smaller payload
         img_byte_arr = io.BytesIO()
         img.save(img_byte_arr, format='JPEG', quality=85)
